@@ -2,7 +2,7 @@
 
 [Open the support directory](https://mitchhowie.github.io/fieldwork-ios/)
 
-These ten apps are in development. Each guide explains how to try a sample, manage records and use optional iCloud sync. The privacy pages describe what each app stores on the device and in iCloud.
+These eleven apps are in development. Each guide explains how to use the app, manage data and restore purchases. The privacy pages describe what each app stores on the device and in iCloud.
 
 | App and guide | What it does | Data handling |
 |---|---|---|
@@ -16,6 +16,7 @@ These ten apps are in development. Each guide explains how to try a sample, mana
 | [Turn Pair](https://mitchhowie.github.io/fieldwork-ios/turnpair/) | Move-in & move-out photos | [Privacy](https://mitchhowie.github.io/fieldwork-ios/turnpair/privacy.html) |
 | [Seed Trail](https://mitchhowie.github.io/fieldwork-ios/seedtrail/) | Sowing, yield & seed stock | [Privacy](https://mitchhowie.github.io/fieldwork-ios/seedtrail/privacy.html) |
 | [Passage Voice](https://mitchhowie.github.io/fieldwork-ios/passagevoice/) | Listen to course PDFs offline | [Privacy](https://mitchhowie.github.io/fieldwork-ios/passagevoice/privacy.html) |
+| [Tideout](https://mitchhowie.github.io/fieldwork-ios/tideout/) | Speaker checks and sound levels | [Privacy](https://mitchhowie.github.io/fieldwork-ios/tideout/privacy.html) |
 
 ## Getting help
 
